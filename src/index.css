@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+    --color-cream: #FDFBF7;
+    --color-soft-green: #E8F5E9;
+    --color-saffron: #FFC107;
+    --color-earthy-brown: #5D4037;
+    --color-dark-text: #1F2937;
+    --font-display: 'Outfit', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+:root {
+    font-family: var(--font-body);
+    background-color: var(--color-cream);
+    color: var(--color-dark-text);
+}
+
+@layer utilities {
+    .btn-primary {
+        @apply bg-saffron text-earthy-brown px-6 py-3 rounded-full font-semibold hover:bg-yellow-200 transition-all duration-300 shadow-md cursor-pointer;
+    }
+
+    .btn-secondary {
+        @apply border-2 border-earthy-brown text-earthy-brown px-6 py-3 rounded-full font-semibold hover:bg-earthy-brown hover:text-white transition-all duration-300 shadow-md cursor-pointer;
+    }
+
+    .section-padding {
+        @apply py-16 px-6 md:px-12 lg:px-24;
+    }
+
+    .heading-large {
+        @apply font-display text-4xl md:text-5xl lg:text-6xl font-bold text-earthy-brown leading-tight;
+    }
+
+    .heading-medium {
+        @apply font-display text-3xl md:text-4xl font-bold text-earthy-brown mb-4;
+    }
+}

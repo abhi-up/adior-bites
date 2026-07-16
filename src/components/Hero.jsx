@@ -4,6 +4,15 @@ import Button from "./Button";
 import SectionWrapper from "./SectionWrapper";
 import heroImg from "../assets/hero-makhana.png";
 import fssaiLogo from "../assets/fssai-logo.png";
+import customer1 from "../assets/customer-1.jpg";
+import customer2 from "../assets/customer-2.jpg";
+import customer3 from "../assets/customer-3.jpg";
+
+const CUSTOMER_AVATARS = [
+  { src: customer1, alt: "ADIOR Bites customer" },
+  { src: customer2, alt: "ADIOR Bites customer" },
+  { src: customer3, alt: "ADIOR Bites customer" },
+];
 
 const Hero = () => {
   return (
@@ -44,10 +53,12 @@ const Hero = () => {
 
           <div className="flex items-center gap-4 pt-8">
             <div className="flex -space-x-3">
-              {[1, 2, 3].map((i) => (
-                <div
-                  key={i}
-                  className="w-10 h-10 rounded-full bg-gray-200 border-2 border-white"
+              {CUSTOMER_AVATARS.map((customer) => (
+                <img
+                  key={customer.src}
+                  src={customer.src}
+                  alt={customer.alt}
+                  className="w-10 h-10 rounded-full object-cover border-2 border-white shadow-sm"
                 />
               ))}
             </div>

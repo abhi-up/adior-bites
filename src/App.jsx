@@ -8,6 +8,7 @@ import Usage from './components/Usage';
 import WhyChoose from './components/WhyChoose';
 import Testimonials from './components/Testimonials';
 import Footer from './components/Footer';
+import Chatbot from './components/Chatbot';
 
 const App = () => {
   // Smooth scroll implementation fix for anchors
@@ -35,6 +36,7 @@ const App = () => {
         <Testimonials />
       </main>
       <Footer />
+      <Chatbot />
     </div>
   );
 };
